@@ -60,7 +60,7 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 - ✏️ **Edit For You cards** — add or remove photos from a card anytime, or delete the card entirely
 - 💬 **Telegram bot (optional)** — prefer chat? Search, browse, and free space from any Telegram app
 - 🗄️ **Auto iCloud Cleanup** — keep iCloud at a fixed size, oldest photos move off automatically
-- ⚡ **Move Now / Keep Forever / Uhella Download albums** — drag photos into **Move Now** to archive them immediately, into **Keep Forever** so they're never moved; **Uhella Download** quietly holds onto originals Uhella has already downloaded, so an old photo doesn't get re-downloaded and archived all over again
+- ⚡ **Move Now / Keep Forever / Uhella Download albums** — drag photos into **Move Now** to archive them immediately, into **Keep Forever** so they're never moved; whenever you download a photo from within the Uhella app, it's auto-tagged into **Uhella Download** so the backend doesn't re-download and re-archive an old photo all over again — remove it from that album yourself if you no longer want that protection
 - 📚 **Multiple Photos libraries** — switch between libraries from the menu bar
 - 💾 **Any drive, movable anytime** — archive to an external disk and migrate later with *Copy Storage to New Drive*, or pick where Uhella keeps its own data with *Choose App Data Location*
 - ♻️ **Restore anytime** — bring archived photos back into Photos with original dates
@@ -80,7 +80,7 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 <td align="center" width="33%"><img src="screenshot_me_en.png" alt="Me — settings and control" width="200" /><br><b>Me</b><br>Everything stays under your control</td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="screenshot_albums.png" alt="Keep Forever, Move Now, Uhella Download albums" width="200" /><br><b>Your Albums</b><br>Keep Forever, Move Now, and Uhella Download (keeps downloaded originals from being re-archived) — all in the Photos app</td>
+<td align="center" width="33%"><img src="screenshot_albums.png" alt="Keep Forever, Move Now, Uhella Download albums" width="200" /><br><b>Your Albums</b><br>Keep Forever, Move Now, and Uhella Download (auto-tagged on download, so it isn't re-archived) — all in the Photos app</td>
 </tr>
 </table>
 
