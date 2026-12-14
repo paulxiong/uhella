@@ -49,7 +49,7 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
    - Drag photos into the **Move Now** album to archive them immediately.
 
 > **Safety first 🛡️**
-> Nothing is ever removed from iCloud until a verified copy exists on your drive. Photos in your **Keep Forever** album are never touched. And every archived photo can be **restored** back into Photos later — with its original date.
+> Nothing is ever removed from iCloud until a verified copy exists on your drive. Photos in your **Keep Forever** album are never touched.
 
 ## Features
 
@@ -67,7 +67,6 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 - ⚡ **Move Now / Keep Forever / Uhella Download albums** — drag photos into **Move Now** to archive them immediately, into **Keep Forever** so they're never moved; whenever you download a photo from within the Uhella app, it's auto-tagged into **Uhella Download** so the backend doesn't re-download and re-archive an old photo all over again — remove it from that album yourself if you no longer want that protection
 - 📚 **Multiple Photos libraries** — switch between libraries from the menu bar
 - 💾 **Any drive, movable anytime** — archive to an external disk and migrate later with *Copy Storage to New Drive*, or pick where Uhella keeps its own data with *Choose App Data Location*
-- ♻️ **Restore anytime** — bring archived photos back into Photos with original dates
 - 🔄 **Auto-updates** — Auto Upgrade is on by default; Uhella checks for updates in the background and installs them
 
 ## Screenshots
@@ -150,7 +149,7 @@ Full walkthrough: **[Local Access setup guide](uhella_static_ip_guide.md)**
 <details>
 <summary><b>Is it safe? Could I lose photos?</b></summary>
 
-A photo becomes eligible for removal from iCloud only after its original has been exported to your drive **and verified**. Photos in the **Keep Forever** album are never removed. Anything archived can be restored back into Photos, with its original capture date.
+A photo becomes eligible for removal from iCloud only after its original has been exported to your drive **and verified**. Photos in the **Keep Forever** album are never removed.
 </details>
 
 <details>
