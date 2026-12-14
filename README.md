@@ -45,7 +45,7 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 2. **Originals are archived to your drive.** Full-quality originals are continuously exported into monthly folders (`~/uhella_archives/2026-07/ …`) on the disk you choose, and each file is **verified** against the archive.
 3. **You free iCloud space — your way.**
    - Tap the **Move** button when Uhella tells you photos are safely archived, or
-   - Set **Auto Archive** ("keep at most N photos in iCloud") and let it run itself, or
+   - Open **Set Up Auto iCloud Cleanup…** from the menu bar, set "keep at most N photos," and let it run itself, or
    - Drag photos into the **Move Now** album to archive them immediately.
 
 > **Safety first 🛡️**
@@ -55,13 +55,14 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 
 - 🔍 **Search by memory, not keywords** — "kids at the beach last summer" just works, powered by local Gemma + vision models
 - 📱 **iPhone app included** — the free [Uhella app](https://apps.apple.com/us/app/uhella/id6737429973) connects straight to your Mac, zero setup on your home Wi-Fi
+- 🔗 **Share For You Cards** — send anyone a link + QR code to one of your photo cards; it opens on their phone or computer with no app install and no account, served straight from your Mac
 - 💬 **Telegram bot (optional)** — prefer chat? Search, browse, and free space from any Telegram app
-- 🗄️ **Auto Archive** — keep iCloud at a fixed size, oldest photos move off automatically
+- 🗄️ **Auto iCloud Cleanup** — keep iCloud at a fixed size, oldest photos move off automatically
 - ⚡ **Move Now / Keep Forever albums** — full manual control with two drag-and-drop albums
 - 📚 **Multiple Photos libraries** — switch between libraries from the menu bar
-- 💾 **Any drive, movable anytime** — archive to an external disk and migrate later with *Copy Storage to New Drive*
+- 💾 **Any drive, movable anytime** — archive to an external disk and migrate later with *Copy Storage to New Drive*, or pick where Uhella keeps its own data with *Choose App Data Location*
 - ♻️ **Restore anytime** — bring archived photos back into Photos with original dates
-- 🔄 **Auto-updates** — checks every 6 hours, updates itself
+- 🔄 **Auto-updates** — Auto Upgrade is on by default; Uhella checks for updates in the background and installs them
 
 ## Install (about 10 minutes — most of it is waiting)
 
@@ -82,30 +83,36 @@ Uhella lives in your **menu bar**:
 
 <img src="menu_en.png" alt="Uhella menu bar" width="360" />
 
-- **Auto Archive** — set the "keep at most N photos" limit
-- **Photo Library** — switch libraries, reset the index, clean caches
-- **Telegram Bot / Configure Telegram** — set up phone access
-- **Check for Updates**, **Start at Login**, **Keep Awake**
+- **Photo Library** — switch libraries, manage libraries & archives, reset the index, clean the photo cache, enable photo content search
+- **Copy Storage to New Drive…**, **Choose App Data Location…**
+- **Set Up Auto iCloud Cleanup…** — set the "keep at most N photos" limit
+- **Local Access…** — look up your Mac's name/IP for a same-Wi-Fi phone connection
+- **Remote Access** — a submenu that holds Tailscale/PGY setup, link sharing, and Telegram (see below)
+- **Auto Upgrade**, **Check for Updates**, **Start at Login**, **Keep Awake**
 
 ### On your phone
 
-**At home, on the same Wi-Fi as your Mac, the [Uhella iPhone app](https://apps.apple.com/us/app/uhella/id6737429973) just works** — open it and it **finds your Mac automatically**, nothing to configure. (You can also type your Mac's name or IP once, if you prefer.)
+**At home, on the same Wi-Fi as your Mac, the [Uhella iPhone app](https://apps.apple.com/us/app/uhella/id6737429973) just works** — open it and it **finds your Mac automatically**, nothing to configure. (You can also open **Local Access…** in the menu bar to copy your Mac's name or IP and paste it in once, if you prefer.)
 
-Want to reach your photos when you're **away from home** too? That's what remote access is for. Pick whichever of these fits you — or skip all of them and keep using Uhella at home only:
+Want to reach your photos when you're **away from home**, or share a card with someone else entirely? That's what the **Remote Access** submenu is for. Pick whichever of these fits you — or skip all of them and keep using Uhella at home only:
 
-**① Tailscale — the full app, from anywhere.** Install the free **[Tailscale](https://tailscale.com)** app on both your iPhone and your Mac and sign in with the same account on each — that's the whole setup. The Uhella app then reaches your Mac securely from anywhere, not just at home.
+**① Tailscale (or PGY) — the full app, from anywhere.** In the menu bar, open **Remote Access → Set Up Remote Access…** and install either the free **[Tailscale](https://tailscale.com)** app, or — if Tailscale doesn't work well where you are — the free **贝锐蒲公英 (PGY)** alternative Uhella also tests against. Sign in with the same account on your iPhone and Mac and that's the whole setup; the Uhella app then reaches your Mac securely from anywhere.
 
 Full walkthrough: **[Tailscale setup guide](uhella_tailscale_guide.md)**
 
-**② Telegram — chat access, from anywhere** (great for chat lovers, ~4 minutes): create a bot with **@BotFather**, paste the token into *Configure Telegram…* in the menu bar app, and start chatting:
+**② Share For You Cards — a public link, no app needed for the other person.** Still in **Remote Access**, open **Set Up Link Sharing…** (a one-time, ~2 minute setup on top of Tailscale). After that, sharing any photo card from the app gives you a link and QR code that opens right in a browser — nothing to install, no account, nothing uploaded anywhere but your own Mac.
+
+Full walkthrough: **[Link sharing setup guide](uhella_link_sharing_guide.md)**
+
+**③ Telegram — chat access, from anywhere** (great for chat lovers, ~4 minutes): in **Remote Access**, click **Configure Telegram…**, create a bot with **@BotFather**, paste the token in, and start chatting:
 
 > `lions` · `Nairobi 2025` · `how many photos from Madagascar?` · `more` · `similar`
 
 Full walkthrough: **[Telegram setup guide](uhella_telegram_guide.md)** · Demo: **[YouTube](https://www.youtube.com/watch?v=K22UKcL3UnM)**
 
-**③ Static IP / local address — a manual fallback, home Wi-Fi only.** In the menu bar app, open **Remote Access → Local Network (Static IP)…** to see your Mac's name and address, and type it into the iPhone app's server picker if auto-discovery ever doesn't find it on its own.
+**④ Local Access — a manual fallback, home Wi-Fi only.** In the menu bar app, open **Local Access…** to see your Mac's name and address, and type it into the iPhone app's server picker if auto-discovery ever doesn't find it on its own.
 
-Full walkthrough: **[Static IP setup guide](uhella_static_ip_guide.md)**
+Full walkthrough: **[Local Access setup guide](uhella_static_ip_guide.md)**
 
 ## FAQ
 
@@ -118,7 +125,13 @@ A photo becomes eligible for removal from iCloud only after its original has bee
 <details>
 <summary><b>What data leaves my Mac?</b></summary>
 
-Your photos are **never uploaded to any AI or cloud service** — all models run locally. Photos leave your Mac only when *you* send them through your own Telegram bot. (For place names, Uhella sends GPS coordinates — never photos — to OpenStreetMap.)
+Your photos are **never uploaded to any AI or cloud service** — all models run locally. Photos leave your Mac only when *you* send them through your own Telegram bot, or *you* share a card via **Share For You Cards**. (For place names, Uhella sends GPS coordinates — never photos — to OpenStreetMap.)
+</details>
+
+<details>
+<summary><b>Is "Share For You Cards" link sharing safe?</b></summary>
+
+Yes — it only exposes the one card you choose to share, served directly from your Mac over a Tailscale Funnel connection. Your library, your backend, and everything else on your Mac stay private. See the **[link sharing guide](uhella_link_sharing_guide.md)** for details.
 </details>
 
 <details>

@@ -1,6 +1,6 @@
-# Uhella — Local Network (Static IP)
+# Uhella — Local Access (Static IP)
 
-The simplest of Uhella's three remote-access options: no install, no sign-in, nothing to configure. If your iPhone is on the same Wi-Fi as your Mac, you're already set up.
+The simplest of Uhella's remote-access options: no install, no sign-in, nothing to configure. If your iPhone is on the same Wi-Fi as your Mac, you're already set up.
 
 ---
 
@@ -8,24 +8,30 @@ The simplest of Uhella's three remote-access options: no install, no sign-in, no
 
 Uhella's backend always listens on your home network — it doesn't need Tailscale or Telegram to be reachable from other devices in your house. This option is just a way to find the address to type in.
 
-| | **Local Network (Static IP)** | Tailscale | Telegram |
+| | **Local Access** | Tailscale / PGY | Telegram |
 |---|---|---|---|
 | Setup required | None | Mac wizard + iPhone install/sign-in | Create a bot, paste a token |
 | Works away from home | ❌ No | ✅ Yes | ✅ Yes |
 | Full Uhella app | ✅ Yes | ✅ Yes | ❌ Chat only |
 
-The one real limitation: this **only works when your iPhone is on the same Wi-Fi/local network as your Mac.** Take your phone out of the house and it won't connect this way — that's what Tailscale or Telegram are for.
+The one real limitation: this **only works when your iPhone is on the same Wi-Fi/local network as your Mac.** Take your phone out of the house and it won't connect this way — that's what Tailscale/PGY or Telegram are for.
 
 ---
 
 ## Finding the Address
 
-In the Uhella menu bar app, open **Remote Access → Local Network (Static IP)…**. A small window opens (titled "Local Network (Static IP)", headed **"Connect via Local Network"**), showing two things your Mac already knows about itself:
+In the Uhella menu bar app, open **Local Access…** (a top-level menu item, not inside the Remote Access submenu). A window opens, titled "Local Network (Static IP)" and headed **"Connect Your iPhone"**:
 
-- **Machine name (recommended):** something like `my-mac-mini.local`
-- **IP address:** a numeric address like `192.168.1.42`
+<img src="local_access_en.png" alt="Connect Your iPhone — Local Access" width="420" />
 
-There's a **Copy Address** button that grabs the full address — including the port Uhella's backend runs on (`8765`), e.g. `http://my-mac-mini.local:8765` — ready to paste on your iPhone.
+It explains the two steps plainly:
+
+- **Step 1: Get Uhella for iPhone** — on your iPhone, open the App Store and search for **"Uhella (又嗨了)"**.
+- **Step 2: Enter This Mac's Address** — the window shows two things your Mac already knows about itself:
+  - **Machine name (recommended):** something like `MacBook-Air-6.local`
+  - **IP address:** a numeric address like `192.168.1.67` (note: *may change if your router reassigns it via DHCP*)
+
+There's a **Copy Address** button that grabs the full address ready to paste on your iPhone.
 
 ---
 
