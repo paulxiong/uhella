@@ -54,8 +54,10 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 ## Features
 
 - 🔍 **Search by memory, not keywords** — "kids at the beach last summer" just works, powered by local Gemma + vision models
+- 🗂️ **Browse results by date or place** — jump straight to "everything from this trip" or "everything from this month," no typing required
 - 📱 **iPhone app included** — the free [Uhella app](https://apps.apple.com/us/app/uhella/id6737429973) connects straight to your Mac, zero setup on your home Wi-Fi
 - 🔗 **Share For You Cards** — send anyone a link + QR code to one of your photo cards; it opens on their phone or computer with no app install and no account, served straight from your Mac
+- ✏️ **Edit For You cards** — add or remove photos from a card anytime, or delete the card entirely
 - 💬 **Telegram bot (optional)** — prefer chat? Search, browse, and free space from any Telegram app
 - 🗄️ **Auto iCloud Cleanup** — keep iCloud at a fixed size, oldest photos move off automatically
 - ⚡ **Move Now / Keep Forever albums** — full manual control with two drag-and-drop albums
@@ -68,10 +70,14 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="screenshot_ask_en.png" alt="Ask — search your library" width="200" /><br><b>Ask</b><br>Search by memory, not keywords</td>
-<td align="center" width="25%"><img src="screenshot_foryou_en.png" alt="For You — AI-curated cards" width="200" /><br><b>For You</b><br>AI-curated cards from your own photos</td>
-<td align="center" width="25%"><img src="screenshot_share_en.png" alt="Share For You Cards" width="200" /><br><b>Share</b><br>Turn any card into a link + QR code</td>
-<td align="center" width="25%"><img src="screenshot_me_en.png" alt="Me — settings and control" width="200" /><br><b>Me</b><br>Everything stays under your control</td>
+<td align="center" width="33%"><img src="screenshot_ask_en.png" alt="Ask — search your library" width="200" /><br><b>Ask</b><br>Search by memory, not keywords</td>
+<td align="center" width="33%"><img src="screenshot_browse_en.png" alt="Browse results by date or place" width="200" /><br><b>Browse</b><br>By date or place, no typing needed</td>
+<td align="center" width="33%"><img src="screenshot_foryou_en.png" alt="For You — AI-curated cards" width="200" /><br><b>For You</b><br>AI-curated cards from your own photos</td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="screenshot_editcard_en.png" alt="Edit a For You card" width="200" /><br><b>Edit a Card</b><br>Add or remove photos anytime</td>
+<td align="center" width="33%"><img src="screenshot_share_en.png" alt="Share For You Cards" width="200" /><br><b>Share</b><br>Turn any card into a link + QR code</td>
+<td align="center" width="33%"><img src="screenshot_me_en.png" alt="Me — settings and control" width="200" /><br><b>Me</b><br>Everything stays under your control</td>
 </tr>
 </table>
 

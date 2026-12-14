@@ -54,8 +54,10 @@ iCloud 2 TB 每年约 **$120**。而你手边多半已经有一块硬盘，能�
 ## 功能一览
 
 - 🔍 **按记忆搜索，而不是按关键词** —「去年夏天孩子们在海边」直接就能搜到，本地 Gemma + 视觉模型驱动
+- 🗂️ **按日期或地点浏览结果** — 直接跳到「这次旅行的全部照片」或「这个月的全部照片」，不用打字
 - 📱 **自带 iPhone App** — 免费的 [Uhella App](https://apps.apple.com/us/app/uhella/id6737429973) 直连你的 Mac，家里 Wi-Fi 下零配置
 - 🔗 **分享「为你推荐」卡片** — 给任何人发一个链接 + 二维码，对方用手机或电脑直接打开，不用装 App，不用注册账号，内容直接由你的 Mac 提供
+- ✏️ **编辑「为你推荐」卡片** — 随时为一张卡片添加或移除照片，也可以整张删除
 - 💬 **Telegram 机器人（可选）** — 喜欢聊天式操作？在任何 Telegram 客户端里搜索、浏览、释放空间
 - 🗄️ **自动释放 iCloud 空间** — 把 iCloud 固定在某个规模，最早的照片自动移出
 - ⚡ **Move Now / Keep Forever 相簿** — 两个拖拽相簿，完全手动掌控
@@ -68,10 +70,14 @@ iCloud 2 TB 每年约 **$120**。而你手边多半已经有一块硬盘，能�
 
 <table>
 <tr>
-<td align="center" width="25%"><img src="screenshot_ask_zh.png" alt="问一问 — 按记忆搜索" width="200" /><br><b>问一问</b><br>按记忆搜索，而不是按关键词</td>
-<td align="center" width="25%"><img src="screenshot_foryou_zh.png" alt="为你推荐 — AI 精选卡片" width="200" /><br><b>为你推荐</b><br>AI 从你的照片里自动精选的卡片</td>
-<td align="center" width="25%"><img src="screenshot_share_zh.png" alt="分享为你推荐卡片" width="200" /><br><b>分享</b><br>把任意一张卡片变成链接 + 二维码</td>
-<td align="center" width="25%"><img src="screenshot_me_zh.png" alt="我的 — 设置与掌控" width="200" /><br><b>我的</b><br>一切尽在你的掌控之中</td>
+<td align="center" width="33%"><img src="screenshot_ask_zh.png" alt="问一问 — 按记忆搜索" width="200" /><br><b>问一问</b><br>按记忆搜索，而不是按关键词</td>
+<td align="center" width="33%"><img src="screenshot_browse_zh.png" alt="按日期或地点浏览" width="200" /><br><b>浏览</b><br>按日期或地点，不用打字</td>
+<td align="center" width="33%"><img src="screenshot_foryou_zh.png" alt="为你推荐 — AI 精选卡片" width="200" /><br><b>为你推荐</b><br>AI 从你的照片里自动精选的卡片</td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="screenshot_editcard_zh.png" alt="编辑为你推荐卡片" width="200" /><br><b>编辑卡片</b><br>随时添加或移除照片</td>
+<td align="center" width="33%"><img src="screenshot_share_zh.png" alt="分享为你推荐卡片" width="200" /><br><b>分享</b><br>把任意一张卡片变成链接 + 二维码</td>
+<td align="center" width="33%"><img src="screenshot_me_zh.png" alt="我的 — 设置与掌控" width="200" /><br><b>我的</b><br>一切尽在你的掌控之中</td>
 </tr>
 </table>
 
