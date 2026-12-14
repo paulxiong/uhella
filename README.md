@@ -60,7 +60,7 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 - ✏️ **Edit For You cards** — add or remove photos from a card anytime, or delete the card entirely
 - 💬 **Telegram bot (optional)** — prefer chat? Search, browse, and free space from any Telegram app
 - 🗄️ **Auto iCloud Cleanup** — keep iCloud at a fixed size, oldest photos move off automatically
-- ⚡ **Move Now / Keep Forever albums** — full manual control with two drag-and-drop albums
+- ⚡ **Move Now / Keep Forever / Uhella Download albums** — drag photos into **Move Now** to archive them immediately, into **Keep Forever** so they're never moved, and anything you restore or download back from the archive lands in **Uhella Download**
 - 📚 **Multiple Photos libraries** — switch between libraries from the menu bar
 - 💾 **Any drive, movable anytime** — archive to an external disk and migrate later with *Copy Storage to New Drive*, or pick where Uhella keeps its own data with *Choose App Data Location*
 - ♻️ **Restore anytime** — bring archived photos back into Photos with original dates
@@ -78,6 +78,9 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 <td align="center" width="33%"><img src="screenshot_editcard_en.png" alt="Edit a For You card" width="200" /><br><b>Edit a Card</b><br>Add or remove photos anytime</td>
 <td align="center" width="33%"><img src="screenshot_share_en.png" alt="Share For You Cards" width="200" /><br><b>Share</b><br>Turn any card into a link + QR code</td>
 <td align="center" width="33%"><img src="screenshot_me_en.png" alt="Me — settings and control" width="200" /><br><b>Me</b><br>Everything stays under your control</td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="screenshot_albums.png" alt="Keep Forever, Move Now, Uhella Download albums" width="200" /><br><b>Your Albums</b><br>Keep Forever, Move Now, and Uhella Download, right in the Photos app</td>
 </tr>
 </table>
 

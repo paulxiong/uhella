@@ -60,7 +60,7 @@ iCloud 2 TB 每年约 **$120**。而你手边多半已经有一块硬盘，能�
 - ✏️ **编辑「为你推荐」卡片** — 随时为一张卡片添加或移除照片，也可以整张删除
 - 💬 **Telegram 机器人（可选）** — 喜欢聊天式操作？在任何 Telegram 客户端里搜索、浏览、释放空间
 - 🗄️ **自动释放 iCloud 空间** — 把 iCloud 固定在某个规模，最早的照片自动移出
-- ⚡ **Move Now / Keep Forever 相簿** — 两个拖拽相簿，完全手动掌控
+- ⚡ **Move Now / Keep Forever / Uhella Download 相簿** — 把照片拖进 **Move Now** 立即归档，拖进 **Keep Forever** 永不移动；从归档恢复或下载回来的照片，会出现在 **Uhella Download** 相簿里
 - 📚 **多照片图库** — 菜单栏里随时切换
 - 💾 **任意硬盘，随时搬家** — 归档到外接磁盘，之后用「Copy Storage to New Drive」整体迁移；也可以用「选择应用数据位置…」自行指定 Uhella 数据的存放位置
 - ♻️ **随时恢复** — 归档照片可恢复回「照片」App，日期不变
@@ -78,6 +78,9 @@ iCloud 2 TB 每年约 **$120**。而你手边多半已经有一块硬盘，能�
 <td align="center" width="33%"><img src="screenshot_editcard_zh.png" alt="编辑为你推荐卡片" width="200" /><br><b>编辑卡片</b><br>随时添加或移除照片</td>
 <td align="center" width="33%"><img src="screenshot_share_zh.png" alt="分享为你推荐卡片" width="200" /><br><b>分享</b><br>把任意一张卡片变成链接 + 二维码</td>
 <td align="center" width="33%"><img src="screenshot_me_zh.png" alt="我的 — 设置与掌控" width="200" /><br><b>我的</b><br>一切尽在你的掌控之中</td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="screenshot_albums.png" alt="Keep Forever、Move Now、Uhella Download 相簿" width="200" /><br><b>你的相簿</b><br>Keep Forever、Move Now、Uhella Download，就在「照片」App 里</td>
 </tr>
 </table>
 
