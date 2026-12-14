@@ -104,7 +104,7 @@ Full walkthrough: **[Tailscale setup guide](uhella_tailscale_guide.md)**
 
 Full walkthrough: **[Link sharing setup guide](uhella_link_sharing_guide.md)**
 
-**③ Telegram — chat access, from anywhere** (great for chat lovers, ~4 minutes): in **Remote Access**, click **Configure Telegram…**, create a bot with **@BotFather**, paste the token in, and start chatting:
+**③ Telegram — chat access, from anywhere** (great for chat lovers, ~4 minutes; more limited than the app — text Q&A only, no photo browsing like the app gives you): in **Remote Access**, click **Configure Telegram…**, create a bot with **@BotFather**, paste the token in, and start chatting:
 
 > `lions` · `Nairobi 2025` · `how many photos from Madagascar?` · `more` · `similar`
 

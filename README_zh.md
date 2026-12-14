@@ -45,7 +45,7 @@ iCloud 2 TB 每年约 **$120**。而你手边多半已经有一块硬盘，能�
 2. **原件归档到你的硬盘。** 全画质原件持续导出到你指定磁盘上的按月文件夹（`~/uhella_archives/2026-07/ …`），每个文件都会**校验**。
 3. **用你喜欢的方式释放 iCloud 空间：**
    - Uhella 通知你「照片已安全归档」时，点一下 **Move** 按钮；或
-   - 设置 **Auto Archive**（「iCloud 里最多保留 N 张」），让它全自动运行；或
+   - 在菜单栏打开 **设置自动释放 iCloud 空间…**，设置「最多保留 N 张」，让它全自动运行；或
    - 把照片拖进 **Move Now** 相簿，立即归档。
 
 > **安全第一 🛡️**
@@ -55,13 +55,14 @@ iCloud 2 TB 每年约 **$120**。而你手边多半已经有一块硬盘，能�
 
 - 🔍 **按记忆搜索，而不是按关键词** —「去年夏天孩子们在海边」直接就能搜到，本地 Gemma + 视觉模型驱动
 - 📱 **自带 iPhone App** — 免费的 [Uhella App](https://apps.apple.com/us/app/uhella/id6737429973) 直连你的 Mac，家里 Wi-Fi 下零配置
+- 🔗 **分享「为你推荐」卡片** — 给任何人发一个链接 + 二维码，对方用手机或电脑直接打开，不用装 App，不用注册账号，内容直接由你的 Mac 提供
 - 💬 **Telegram 机器人（可选）** — 喜欢聊天式操作？在任何 Telegram 客户端里搜索、浏览、释放空间
-- 🗄️ **Auto Archive** — 把 iCloud 固定在某个规模，最早的照片自动移出
+- 🗄️ **自动释放 iCloud 空间** — 把 iCloud 固定在某个规模，最早的照片自动移出
 - ⚡ **Move Now / Keep Forever 相簿** — 两个拖拽相簿，完全手动掌控
 - 📚 **多照片图库** — 菜单栏里随时切换
-- 💾 **任意硬盘，随时搬家** — 归档到外接磁盘，之后用「Copy Storage to New Drive」整体迁移
+- 💾 **任意硬盘，随时搬家** — 归档到外接磁盘，之后用「Copy Storage to New Drive」整体迁移；也可以用「选择应用数据位置…」自行指定 Uhella 数据的存放位置
 - ♻️ **随时恢复** — 归档照片可恢复回「照片」App，日期不变
-- 🔄 **自动更新** — 每 6 小时检查一次，自动升级
+- 🔄 **自动更新** — 「自动升级」默认开启，Uhella 会在后台检查并安装更新
 
 ## 安装（约 10 分钟，大部分时间在等下载）
 
@@ -76,7 +77,7 @@ iCloud 2 TB 每年约 **$120**。而你手边多半已经有一块硬盘，能�
 
 装好之后，它会自己保持最新，iPhone App 在家里 Wi-Fi 下也已经可以直接使用，不用额外设置。
 
-> **远程访问（见下文）完全可选。** 不需要的话可以跳过 —— 不设置远程访问，Uhella 在家里一样能完整使用，**无论你是否设置远程访问，Auto Archive 以及 Mac 上的其它一切都会照常运行。** 只有当你想在出门在外时也用 iPhone App 访问照片，才需要设置它。
+> **远程访问（见下文）完全可选。** 不需要的话可以跳过 —— 不设置远程访问，Uhella 在家里一样能完整使用，**无论你是否设置远程访问，自动释放 iCloud 空间以及 Mac 上的其它一切都会照常运行。** 只有当你想在出门在外时也用 iPhone App 访问照片、或把卡片分享给别人，才需要设置它。
 
 ## 日常使用
 
@@ -84,30 +85,36 @@ Uhella 常驻**菜单栏**：
 
 <img src="menu_zh.png" alt="Uhella 菜单栏" width="360" />
 
-- **Auto Archive** — 设置「最多保留 N 张」上限
-- **Photo Library** — 切换图库、重建索引、清理缓存
-- **Telegram Bot / Configure Telegram** — 配置手机访问
-- **Check for Updates**、**Start at Login**、**Keep Awake**
+- **照片图库** — 切换图库、管理图库与存档、重置索引、清理照片缓存、启用照片内容搜索
+- **复制存储到新硬盘…**、**选择应用数据位置…**
+- **设置自动释放 iCloud 空间…** — 设置「最多保留 N 张」上限
+- **本地访问…** — 查看 Mac 的名称 / IP，用于同一 Wi-Fi 下的手机连接
+- **远程访问** — 一个子菜单，里面是 Tailscale/PGY 设置、链接分享和 Telegram（见下文）
+- **自动升级**、**检查更新**、**登录时启动**、**保持唤醒**
 
 ### 手机端
 
-**在家里，和 Mac 连同一个 Wi-Fi 时，[Uhella iPhone App](https://apps.apple.com/us/app/uhella/id6737429973) 直接就能用** — 打开它就会**自动找到你的 Mac**，什么都不用配置。（也可以手动输入一次 Mac 的名称或 IP。）
+**在家里，和 Mac 连同一个 Wi-Fi 时，[Uhella iPhone App](https://apps.apple.com/us/app/uhella/id6737429973) 直接就能用** — 打开它就会**自动找到你的 Mac**，什么都不用配置。（也可以在菜单栏打开**本地访问…**，复制 Mac 的名称或 IP，手动输入一次。）
 
-想在**出门在外**时也能访问照片？这就是远程访问要解决的问题。从下面任选一种 —— 或者都不用，只在家里用 Uhella 也完全没问题：
+想在**出门在外**时也能访问照片，或者把一张卡片分享给别人？这就是**远程访问**子菜单要解决的问题。从下面任选一种 —— 或者都不用，只在家里用 Uhella 也完全没问题：
 
-**① Tailscale — 完整 App，随处可用。** 在 iPhone 和 Mac 上都安装免费的 **[Tailscale](https://tailscale.com)**，用同一个账号登录 — 设置就这么多。之后 Uhella App 会从任何地方安全地连回你的 Mac，不只是在家里。
+**① Tailscale（或 PGY）— 完整 App，随处可用。** 在菜单栏打开 **远程访问 → 设置远程访问…**，安装免费的 **[Tailscale](https://tailscale.com)**，或者 — 如果 Tailscale 在你所在的地方不好用 — 用 Uhella 同样测试过的 **贝锐蒲公英 (PGY)** 作为替代。在 iPhone 和 Mac 上用同一个账号登录，设置就这么多；之后 Uhella App 会从任何地方安全地连回你的 Mac。
 
 完整教程：**[Tailscale 设置指南](uhella_tailscale_guide.md)**
 
-**② Telegram — 聊天式访问，随处可用**（喜欢聊天式操作的话，约 4 分钟）：用 **@BotFather** 创建机器人，把 token 粘贴进菜单栏 App 里的 *Configure Telegram…*，就可以开聊：
+**② 分享「为你推荐」卡片 — 一个公开链接，对方不用装任何 App。** 同样在**远程访问**里，打开 **设置链接分享…**（在 Tailscale 基础上的一次性设置，约 2 分钟）。设置好之后，在 App 里分享任意一张照片卡片，都会得到一个链接和二维码 — 不用安装，不用注册账号，除了你自己的 Mac，不会上传到任何地方。
+
+完整教程：**[链接分享设置指南](uhella_link_sharing_guide_zh.md)**
+
+**③ Telegram — 聊天式访问，随处可用**（喜欢聊天式操作的话，约 4 分钟；功能比 App 更有限，仅支持文字问答，无法像 App 一样浏览照片）：在**远程访问**里点 **配置 Telegram…**，用 **@BotFather** 创建机器人，把 token 粘贴进去，就可以开聊：
 
 > `狮子` · `Nairobi 2025` · `马达加斯加一共有多少张照片？` · `more` · `similar`
 
-完整教程：**[Telegram 设置指南](uhella_telegram_guide.md)** · 演示视频：**[YouTube](https://www.youtube.com/watch?v=K22UKcL3UnM)**
+完整教程：**[Telegram 设置指南](uhella_telegram_guide.md)**（英文）· 演示视频：**[YouTube](https://www.youtube.com/watch?v=K22UKcL3UnM)**
 
-**③ 静态 IP / 本地地址 — 手动兜底方式，仅限家里 Wi-Fi。** 在菜单栏 App 中打开 **Remote Access → Local Network (Static IP)…**，可以看到 Mac 的名称和地址；如果自动发现没找到，就手动输入到 iPhone App 的服务器选择器里。
+**④ 本地访问 — 手动兜底方式，仅限家里 Wi-Fi。** 在菜单栏 App 中打开 **本地访问…**，可以看到 Mac 的名称和地址；如果自动发现没找到，就手动输入到 iPhone App 的服务器选择器里。
 
-完整教程：**[静态 IP 设置指南](uhella_static_ip_guide.md)**
+完整教程：**[本地访问设置指南](uhella_static_ip_guide.md)**（英文）
 
 ## 常见问题
 
@@ -120,7 +127,13 @@ Uhella 常驻**菜单栏**：
 <details>
 <summary><b>哪些数据会离开我的 Mac？</b></summary>
 
-你的照片**绝不会上传到任何 AI 或云服务** — 所有模型都在本地运行。只有当*你自己*通过你配置的 Telegram 机器人发送照片时，照片才会离开你的 Mac。（解析地名时，Uhella 只会向 OpenStreetMap 发送 GPS 坐标，绝不发送照片。）
+你的照片**绝不会上传到任何 AI 或云服务** — 所有模型都在本地运行。只有当*你自己*通过你配置的 Telegram 机器人发送照片、或*你自己*用「分享为你推荐卡片」分享一张卡片时，照片才会离开你的 Mac。（解析地名时，Uhella 只会向 OpenStreetMap 发送 GPS 坐标，绝不发送照片。）
+</details>
+
+<details>
+<summary><b>「分享为你推荐卡片」的链接分享安全吗？</b></summary>
+
+安全 — 它只会公开你主动选择分享的那一张卡片，内容直接由你的 Mac 通过 Tailscale Funnel 连接提供。你的图库、后端和 Mac 上的其它一切都保持私密。详见**[链接分享设置指南](uhella_link_sharing_guide_zh.md)**。
 </details>
 
 <details>
