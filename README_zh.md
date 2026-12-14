@@ -64,6 +64,17 @@ iCloud 2 TB 每年约 **$120**。而你手边多半已经有一块硬盘，能�
 - ♻️ **随时恢复** — 归档照片可恢复回「照片」App，日期不变
 - 🔄 **自动更新** — 「自动升级」默认开启，Uhella 会在后台检查并安装更新
 
+## 截图
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="screenshot_ask_zh.png" alt="问一问 — 按记忆搜索" width="200" /><br><b>问一问</b><br>按记忆搜索，而不是按关键词</td>
+<td align="center" width="25%"><img src="screenshot_foryou_zh.png" alt="为你推荐 — AI 精选卡片" width="200" /><br><b>为你推荐</b><br>AI 从你的照片里自动精选的卡片</td>
+<td align="center" width="25%"><img src="screenshot_share_zh.png" alt="分享为你推荐卡片" width="200" /><br><b>分享</b><br>把任意一张卡片变成链接 + 二维码</td>
+<td align="center" width="25%"><img src="screenshot_me_zh.png" alt="我的 — 设置与掌控" width="200" /><br><b>我的</b><br>一切尽在你的掌控之中</td>
+</tr>
+</table>
+
 ## 安装（约 10 分钟，大部分时间在等下载）
 
 **你需要：** 一台 **macOS 13+** 的 Mac（Apple Silicon 或 Intel），约 8 GB 空闲磁盘放 AI 模型，最好是一台常开的 Mac —— **Mac mini** 最合适。

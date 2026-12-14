@@ -64,6 +64,17 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 - ♻️ **Restore anytime** — bring archived photos back into Photos with original dates
 - 🔄 **Auto-updates** — Auto Upgrade is on by default; Uhella checks for updates in the background and installs them
 
+## Screenshots
+
+<table>
+<tr>
+<td align="center" width="25%"><img src="screenshot_ask_en.png" alt="Ask — search your library" width="200" /><br><b>Ask</b><br>Search by memory, not keywords</td>
+<td align="center" width="25%"><img src="screenshot_foryou_en.png" alt="For You — AI-curated cards" width="200" /><br><b>For You</b><br>AI-curated cards from your own photos</td>
+<td align="center" width="25%"><img src="screenshot_share_en.png" alt="Share For You Cards" width="200" /><br><b>Share</b><br>Turn any card into a link + QR code</td>
+<td align="center" width="25%"><img src="screenshot_me_en.png" alt="Me — settings and control" width="200" /><br><b>Me</b><br>Everything stays under your control</td>
+</tr>
+</table>
+
 ## Install (about 10 minutes — most of it is waiting)
 
 **You need:** a Mac running **macOS 13+** (Apple Silicon or Intel), ~8 GB free disk for the AI models, and ideally a Mac that stays on — a **Mac mini** is perfect.
