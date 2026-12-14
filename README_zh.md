@@ -58,6 +58,10 @@ iCloud 2 TB 每年约 **$120**。而你手边多半已经有一块硬盘，能�
 - 📱 **自带 iPhone App** — 免费的 [Uhella App](https://apps.apple.com/us/app/uhella/id6737429973) 直连你的 Mac，家里 Wi-Fi 下零配置
 - 🔗 **分享「为你推荐」卡片** — 给任何人发一个链接 + 二维码，对方用手机或电脑直接打开，不用装 App，不用注册账号，内容直接由你的 Mac 提供
 - ✏️ **编辑「为你推荐」卡片** — 随时为一张卡片添加或移除照片，也可以整张删除
+- 📌 **把照片固定到分组（Group）** — 浏览时给照片打分（Love / Like / Neutral），把中意的固定进某个分组，随时可以生成视频或拼图
+- 🎬 **生成视频** — 把一个分组变成照片幻灯片视频，可以为每张照片单独设置显示时长（1–10 秒），还能录制配音
+- 🧩 **生成拼图** — 把一个分组里的照片拼成一张拼图
+- 🔎 **多段式缩放与运镜** — 用手指捏合缩放，拖动设置起点和多个终点，为视频里的每张照片做出 Ken Burns 式的运镜效果
 - 💬 **Telegram 机器人（可选）** — 喜欢聊天式操作？在任何 Telegram 客户端里搜索、浏览、释放空间
 - 🗄️ **自动释放 iCloud 空间** — 把 iCloud 固定在某个规模，最早的照片自动移出
 - ⚡ **Move Now / Keep Forever / Uhella Download 相簿** — 把照片拖进 **Move Now** 立即归档，拖进 **Keep Forever** 永不移动；在 Uhella App 里下载一张照片时，它会自动被标记进 **Uhella Download** 相簿，避免同一张较旧的照片被后端重复下载、重复归档 — 如果不再需要这层保护，自己把它从这个相簿里移出即可
@@ -81,6 +85,13 @@ iCloud 2 TB 每年约 **$120**。而你手边多半已经有一块硬盘，能�
 </tr>
 <tr>
 <td align="center" width="33%"><img src="screenshot_albums.png" alt="Keep Forever、Move Now、Uhella Download 相簿" width="200" /><br><b>你的相簿</b><br>Keep Forever、Move Now，以及下载时自动标记、防止重复归档的 Uhella Download — 都在「照片」App 里</td>
+<td align="center" width="33%"><img src="screenshot_group.png" alt="把照片固定进分组" width="200" /><br><b>固定与分组</b><br>给照片打分，固定进一个分组</td>
+<td align="center" width="33%"><img src="screenshot_createvideo.png" alt="生成视频或录制配音" width="200" /><br><b>生成视频</b><br>照片变视频，还能录制配音</td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="screenshot_videoduration.png" alt="设置每张照片的时长与评分" width="200" /><br><b>时长与评分</b><br>给每张照片打分，设置显示时长</td>
+<td align="center" width="33%"><img src="screenshot_videozoom.png" alt="多段式缩放运镜" width="200" /><br><b>运镜缩放</b><br>每张照片的多段式 Ken Burns 运镜</td>
+<td align="center" width="33%"><img src="screenshot_quickcreate.png" alt="生成视频或拼图" width="200" /><br><b>视频 / 拼图</b><br>把一个分组变成视频或拼图</td>
 </tr>
 </table>
 

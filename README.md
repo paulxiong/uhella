@@ -58,6 +58,10 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 - 📱 **iPhone app included** — the free [Uhella app](https://apps.apple.com/us/app/uhella/id6737429973) connects straight to your Mac, zero setup on your home Wi-Fi
 - 🔗 **Share For You Cards** — send anyone a link + QR code to one of your photo cards; it opens on their phone or computer with no app install and no account, served straight from your Mac
 - ✏️ **Edit For You cards** — add or remove photos from a card anytime, or delete the card entirely
+- 📌 **Pin photos into Groups** — rate shots Love / Like / Neutral as you browse, and pin the best ones into one of several Groups, ready to turn into a video or collage
+- 🎬 **Generate Video** — turn a Group into a photo-slideshow video, with per-photo display duration (1–10 seconds) and an optional recorded voiceover
+- 🧩 **Generate Collage** — combine a Group's photos into a single collage image
+- 🔎 **Multi-stop pan & zoom** — pinch to zoom and drag to set a start point and multiple stops, for a Ken-Burns-style moving shot across each photo in the video
 - 💬 **Telegram bot (optional)** — prefer chat? Search, browse, and free space from any Telegram app
 - 🗄️ **Auto iCloud Cleanup** — keep iCloud at a fixed size, oldest photos move off automatically
 - ⚡ **Move Now / Keep Forever / Uhella Download albums** — drag photos into **Move Now** to archive them immediately, into **Keep Forever** so they're never moved; whenever you download a photo from within the Uhella app, it's auto-tagged into **Uhella Download** so the backend doesn't re-download and re-archive an old photo all over again — remove it from that album yourself if you no longer want that protection
@@ -81,6 +85,13 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 </tr>
 <tr>
 <td align="center" width="33%"><img src="screenshot_albums.png" alt="Keep Forever, Move Now, Uhella Download albums" width="200" /><br><b>Your Albums</b><br>Keep Forever, Move Now, and Uhella Download (auto-tagged on download, so it isn't re-archived) — all in the Photos app</td>
+<td align="center" width="33%"><img src="screenshot_group.png" alt="Pin photos into a Group" width="200" /><br><b>Pin & Group</b><br>Rate and pin photos into a Group</td>
+<td align="center" width="33%"><img src="screenshot_createvideo.png" alt="Create Video or add a voiceover" width="200" /><br><b>Generate Video</b><br>Photos to Video, with an optional voiceover</td>
+</tr>
+<tr>
+<td align="center" width="33%"><img src="screenshot_videoduration.png" alt="Set per-photo duration and taste" width="200" /><br><b>Duration & Taste</b><br>Rate each photo, set how long it's on screen</td>
+<td align="center" width="33%"><img src="screenshot_videozoom.png" alt="Multi-stop pan and zoom" width="200" /><br><b>Pan & Zoom</b><br>Multi-stop Ken-Burns-style zoom per photo</td>
+<td align="center" width="33%"><img src="screenshot_quickcreate.png" alt="Generate Video or Collage" width="200" /><br><b>Video / Collage</b><br>Turn a Group into a video or a collage</td>
 </tr>
 </table>
 
