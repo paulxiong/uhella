@@ -39,6 +39,8 @@ iCloud 2 TB 每年约 **$120**。而你手边多半已经有一块硬盘，能�
 
 ## 工作原理
 
+<img src="overview_zh.png" alt="Uhella 如何释放 iCloud 空间" width="640" />
+
 1. **本地 AI 认识你的照片库。** 视觉模型在你的 Mac 上逐张「看」照片并写下描述，任何内容都不会上传。
 2. **原件归档到你的硬盘。** 全画质原件持续导出到你指定磁盘上的按月文件夹（`~/uhella_archives/2026-07/ …`），每个文件都会**校验**。
 3. **用你喜欢的方式释放 iCloud 空间：**
@@ -80,7 +82,7 @@ iCloud 2 TB 每年约 **$120**。而你手边多半已经有一块硬盘，能�
 
 Uhella 常驻**菜单栏**：
 
-<img src="截屏2026-07-30 14.26.29.png" alt="Uhella 菜单栏" width="360" />
+<img src="menu_zh.png" alt="Uhella 菜单栏" width="360" />
 
 - **Auto Archive** — 设置「最多保留 N 张」上限
 - **Photo Library** — 切换图库、重建索引、清理缓存

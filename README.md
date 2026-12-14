@@ -39,6 +39,8 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 
 ## How it works
 
+<img src="overview_en.png" alt="How Uhella frees iCloud space" width="640" />
+
 1. **Local AI learns your library.** A vision model on your Mac looks at every photo and writes a description; nothing is uploaded anywhere.
 2. **Originals are archived to your drive.** Full-quality originals are continuously exported into monthly folders (`~/uhella_archives/2026-07/ …`) on the disk you choose, and each file is **verified** against the archive.
 3. **You free iCloud space — your way.**
@@ -78,7 +80,7 @@ That's it — Uhella keeps itself updated automatically from then on, and the iP
 
 Uhella lives in your **menu bar**:
 
-<img src="menu.png" alt="Uhella menu bar" width="360" />
+<img src="menu_en.png" alt="Uhella menu bar" width="360" />
 
 - **Auto Archive** — set the "keep at most N photos" limit
 - **Photo Library** — switch libraries, reset the index, clean caches
