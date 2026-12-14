@@ -1,0 +1,38 @@
+Stop paying for more iCloud storage — and stop losing track of your best memories.
+
+Uhella is a free companion for your Photos library. It quietly moves older originals out of iCloud onto your own Mac (or an external drive), frees up space without ever deleting a photo, and gives you a private AI photo assistant that runs entirely on your own hardware — nothing you search, tag, or browse ever leaves your Mac unless you choose to share it.
+
+WHY UHELLA
+
+• Your photos never touch someone else's servers — the AI runs 100% locally on your Mac
+• No monthly fee for more storage — a drive you already own holds the same photos, forever
+• Search works even offline — ask for "lions," "Nairobi 2025," or "sunset at the beach" and get real answers, not just filename matches
+• You can always get a photo back — nothing is removed from iCloud until a verified copy exists on your drive, and everything can be restored with its original date
+
+SEARCH & BROWSE
+• Ask about your photos in plain language — dates, places, people, objects, moods
+• Browse results by date or place, no typing needed
+• For You: AI automatically curates cards from your library's best moments, grouped by trip or place
+
+MAKE SOMETHING WITH YOUR MEMORIES
+• Rate photos (Love / Like / Neutral) and pin your favorites into a Group
+• Generate Video — turn a Group into a photo-slideshow video, with per-photo display duration and an optional recorded voiceover
+• Multi-stop pan & zoom — pinch to zoom and set multiple stops for a Ken-Burns-style moving shot
+• Generate Collage — combine a Group's photos into one shareable image
+• Edit any "For You" card anytime — add, remove, or delete
+
+SHARE WITHOUT EXPOSING YOUR LIBRARY
+• Share For You Cards: turn any card into a link and QR code that opens on any phone or computer — no app install, no account, nothing uploaded anywhere but your own Mac
+
+FREE UP ICLOUD SPACE, AUTOMATICALLY
+• Auto iCloud Cleanup keeps your library at whatever size you choose — oldest photos move off automatically, always verified before anything leaves iCloud
+• Move Now and Keep Forever albums give you full manual control
+• Move your archive to a bigger drive anytime, or restore anything back into Photos with its original date
+
+STAY REACHABLE FROM ANYWHERE (ALL OPTIONAL)
+• The free Uhella iPhone app finds your Mac automatically on your home Wi-Fi
+• Tailscale (or the PGY alternative) gives you the full app experience from anywhere in the world
+• A Telegram bot is available for quick chat-style access
+• None of this is required — Uhella works completely at home with zero setup
+
+Your photos, your Mac, your rules. Uhella is free, with no account and no subscription.
