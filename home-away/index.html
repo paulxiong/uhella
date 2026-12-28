@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digit-Home</title>
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #111318;
+    color: #e8e8ec;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    text-align: center;
+    padding: 24px;
+    box-sizing: border-box;
+  }
+  .card { max-width: 420px; }
+  .door { font-size: 48px; margin-bottom: 12px; }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  p { font-size: 14px; color: #a7a7b0; margin: 0; line-height: 1.5; }
+  .spinner {
+    width: 22px; height: 22px; margin: 0 auto 16px;
+    border: 3px solid #3a3d47;
+    border-top-color: #e8e8ec;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div id="checking">
+      <div class="spinner"></div>
+      <h1>Knocking on the door&hellip;</h1>
+      <p>Checking whether the house is reachable right now.</p>
+    </div>
+    <div id="away" style="display:none">
+      <div class="door">&#128682;</div>
+      <h1>The host isn&rsquo;t home right now</h1>
+      <p>This home is only reachable while the host&rsquo;s Mac is on and
+         connected. Try this link again later.</p>
+    </div>
+    <div id="broken" style="display:none">
+      <h1>This link is missing its destination</h1>
+      <p>Ask whoever sent you this link to send it again.</p>
+    </div>
+  </div>
+  <script>
+    // Share links (room-scoped or single-card) should point here with the
+    // real backend URL in ?target=, instead of directly at the Funnel
+    // host, so a visitor sees "host isn't home" instead of a raw
+    // connection error when the Mac is off. We can't tell from a static
+    // page whether the target 404s or is simply unreachable, so any
+    // request that resolves at all -- including an opaque no-cors
+    // response or an HTTP error status -- is treated as "home": the real
+    // page will show its own not-found/expired state from there.
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var target = params.get('target');
+      var checking = document.getElementById('checking');
+      var away = document.getElementById('away');
+      var broken = document.getElementById('broken');
+
+      if (!target) {
+        checking.style.display = 'none';
+        broken.style.display = 'block';
+        return;
+      }
+
+      var timeoutMs = 4000;
+      var controller = new AbortController();
+      var timer = setTimeout(function () { controller.abort(); }, timeoutMs);
+
+      fetch(target, { mode: 'no-cors', signal: controller.signal })
+        .then(function () {
+          clearTimeout(timer);
+          location.href = target;
+        })
+        .catch(function () {
+          clearTimeout(timer);
+          checking.style.display = 'none';
+          away.style.display = 'block';
+        });
+    })();
+  </script>
+</body>
+</html>
