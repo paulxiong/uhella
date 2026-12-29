@@ -1,0 +1,22 @@
+Uhella Backend — Proprietary Freeware License
+
+Copyright (c) 2026 Paul Xiong. All rights reserved.
+
+This repository distributes pre-built binaries of the Uhella Backend application
+(the "Software"). No source code is included or made available in this repository.
+
+Permission is granted to any person obtaining a copy of the Software to download
+and run it, free of charge, for personal, non-commercial use.
+
+You may NOT:
+- redistribute, sell, or sublicense the Software or any part of it;
+- reverse engineer, decompile, or disassemble the Software, except to the extent
+  such restriction is prohibited by applicable law;
+- modify the Software or create derivative works from it.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE SOFTWARE.
+
+Questions or support requests: open an issue in this repository.
