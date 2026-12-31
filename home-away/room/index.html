@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>家居设计 · Home Design</title>
+<!-- Telegram and iMessage make their card from this page alone; they never
+     follow it to the room. WeChat uses the room's own title and picture. -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Uhella">
+<meta property="og:title" content="家居设计 · Home Design">
+<meta property="og:description" content="敲敲门，进来看看吧。Knock, and come on in.">
+<meta property="og:image" content="https://paulxiong.github.io/uhella/home-away/room/home.png">
+<meta property="og:image:width" content="600">
+<meta property="og:image:height" content="600">
+<meta name="twitter:card" content="summary">
+<link rel="apple-touch-icon" href="https://paulxiong.github.io/uhella/home-away/room/home.png">
+<style>
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #111318;
+    color: #e8e8ec;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    text-align: center;
+    padding: 24px;
+    box-sizing: border-box;
+  }
+  .card { max-width: 420px; }
+  .door { font-size: 48px; margin-bottom: 12px; }
+  h1 { font-size: 20px; margin: 0 0 8px; }
+  p { font-size: 14px; color: #a7a7b0; margin: 0; line-height: 1.5; }
+  .spinner {
+    width: 22px; height: 22px; margin: 0 auto 16px;
+    border: 3px solid #3a3d47;
+    border-top-color: #e8e8ec;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div id="checking">
+      <div class="spinner"></div>
+      <h1>正在敲门……<br>Knocking on the door&hellip;</h1>
+      <p>正在确认主人是否在家。<br>Checking whether the house is reachable right now.</p>
+    </div>
+    <div id="away" style="display:none">
+      <div class="door">&#128682;</div>
+      <h1>主人现在不在家<br>The host isn&rsquo;t home right now</h1>
+      <p>主人的 Mac 开机并联网时才能访问，请稍后再试。<br>
+         This home is only reachable while the host&rsquo;s Mac is on and
+         connected. Try this link again later.</p>
+    </div>
+    <div id="broken" style="display:none">
+      <h1>链接不完整<br>This link is missing its destination</h1>
+      <p>请让对方重新发送链接。<br>Ask whoever sent you this link to send it again.</p>
+    </div>
+  </div>
+  <script>
+    // Room links point here (card links to ../index.html) with the
+    // real backend URL in ?target=, instead of directly at the Funnel
+    // host, so a visitor sees "host isn't home" instead of a raw
+    // connection error when the Mac is off. We can't tell from a static
+    // page whether the target 404s or is simply unreachable, so any
+    // request that resolves at all -- including an opaque no-cors
+    // response or an HTTP error status -- is treated as "home": the real
+    // page will show its own not-found/expired state from there.
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var target = params.get('target');
+      var checking = document.getElementById('checking');
+      var away = document.getElementById('away');
+      var broken = document.getElementById('broken');
+
+      if (!target) {
+        checking.style.display = 'none';
+        broken.style.display = 'block';
+        return;
+      }
+
+      var timeoutMs = 4000;
+      var controller = new AbortController();
+      var timer = setTimeout(function () { controller.abort(); }, timeoutMs);
+
+      fetch(target, { mode: 'no-cors', signal: controller.signal })
+        .then(function () {
+          clearTimeout(timer);
+          location.href = target;
+        })
+        .catch(function () {
+          clearTimeout(timer);
+          checking.style.display = 'none';
+          away.style.display = 'block';
+        });
+    })();
+  </script>
+</body>
+</html>
