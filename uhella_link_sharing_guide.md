@@ -1,6 +1,6 @@
-# Uhella — Share For You Cards (Link Sharing)
+# Uhella — Link Sharing (Cards and Home Design Rooms)
 
-Share a photo card with anyone — they get a link and a QR code that opens right on their phone or computer. No app to install, no account to create, nothing uploaded anywhere but your own Mac.
+Share a photo card, or a room from **Home Design**, with anyone — they get a link and a QR code that opens right on their phone or computer. No app to install, no account to create, nothing uploaded anywhere but your own Mac.
 
 ---
 
@@ -34,14 +34,33 @@ Once link sharing is enabled, sharing any photo card from the Uhella app gives y
 
 - They open it in any phone or computer browser — no Uhella app required on their end.
 - It's served directly from your Mac over your Tailscale Funnel connection; nothing is copied to a third-party server.
-- Nothing else on your Mac or in your library is exposed — only the specific card you chose to share.
+- Nothing else in your library is exposed — only the card you chose to share.
+- The link stops working after 3 days. The end date is shown with the link.
+
+---
+
+## Sharing a Home Design Room
+
+In the iPhone app (2.5.4 or later), open **Me → Home Design**, open a room's menu, and choose **Get share link**. A room link works differently from a card link:
+
+- Whoever has it can **decorate that room**: choose which of its photos are on display, or remove photos from the room. No password is needed, and your originals aren't touched.
+- They see all the photos you added to that room, not only the ones on display.
+- They also see what's on display in the entry hall and the four public rooms. Other bedrooms stay locked.
+- From the room's page they can share a **view-only** link with anyone else.
+- It doesn't expire. To end every link to a room, choose **Turn off links** in the room's menu.
+
+---
+
+## If Your Mac Is Off
+
+Your Mac serves the photos, so it has to be on and connected. If it isn't, visitors see "The host isn't home right now" and can try the same link again later.
 
 ---
 
 ## Is It Safe?
 
-Funnel only exposes the one URL Uhella serves for a shared card — not your whole backend, not your Photos library, not your Telegram bot. Turning off **Set Up Link Sharing** (or just not sharing anything) means nothing is ever exposed publicly.
+Funnel only reaches the separate page server Uhella uses for shared cards and rooms — not your whole backend and not your Photos library. If you never create a link, none of your photos can be opened this way. Anyone who has a link can open it, so send it only to people you trust.
 
 ---
 
-*Uhella keeps everything local on your Mac. Link sharing only publishes the specific card you choose to share — your library and everything else stay private.*
+*Uhella keeps everything local on your Mac. Link sharing only opens the cards and rooms you choose to share — the rest of your library stays private.*

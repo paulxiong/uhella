@@ -1,4 +1,6 @@
-# Uhella — Your Private Photo Memory
+# Uhella — Telegram Bot (Older, Optional)
+
+> **You don't need this to use Uhella.** The [iPhone app](https://apps.apple.com/us/app/uhella/id6737429973) is the main way to use it: it browses, searches and shares your photos, and finds your Mac on your Wi-Fi by itself. Start with the [README](README.md). The Telegram bot is an older, chat-only option that may get less support in future.
 
 Your entire photo library. Searchable by memory, not just keywords. Accessible from anywhere, privately.
 
@@ -21,7 +23,7 @@ You probably already use one of those. Here's where they fall short — and what
 
 Google Photos and iCloud are great for storage and basic search. But they work on **their** terms — your photos live on their servers, their AI decides what matters, and you can't teach them anything. The moment you cancel, your access gets complicated.
 
-Uhella is different: the AI runs on your Mac, your photos never move, and **you** train it over time by just chatting.
+Uhella is different: the AI runs on your Mac, your library is never uploaded to a cloud photo service, and **you** train it over time by just chatting.
 
 ---
 
@@ -47,10 +49,10 @@ Honest answer: **about 10 minutes**, and most of it is waiting, not doing.
 
 Here's the full process:
 
-1. **Download** the Uhella app from [github.com/paulxiong/uhella/releases/tag/1.1.8](https://github.com/paulxiong/uhella/releases/tag/1.1.8) — one `.dmg` file, drag it to Applications, open it
+1. **Download** the Uhella app from [the latest release](https://github.com/paulxiong/uhella/releases/latest) — one `.dmg` file, drag it to Applications, open it
 2. **Grant Photos access** — macOS will ask, click Allow
 3. **Create a Telegram bot** — Telegram has a built-in "BotFather" account; send it one message, copy the token it gives you
-4. **Paste the token** into Uhella's settings window
+4. **Paste the token** into **Remote Access → Configure Telegram…** in the menu bar
 5. **Wait** — Uhella quietly reads and describes your entire library in the background (a few hours for large libraries, nothing you need to watch)
 6. **Open Telegram and start chatting**
 
@@ -62,14 +64,9 @@ That's it. No terminal, no configuration files, no developer tools required.
 
 ## Will It Change or Delete My Photos?
 
-**No. Uhella never touches your photos.**
+**Searching and chatting never change your photos.** Uhella keeps its descriptions and search index in its own database, separate from the Photos app.
 
-- It reads your Photos library the same way a slideshow screensaver would — as a viewer, not an editor
-- It cannot move, rename, delete, or modify any photo
-- It stores its own notes (descriptions, search index) in a separate database file that has nothing to do with your Photos app
-- If you uninstall Uhella, your Photos library is exactly as you left it
-
-Your photos are safe. The only thing Uhella writes to disk is its own index — a set of notes about your photos that it uses to answer your questions.
+**Freeing up iCloud space does remove photos from your Photos library**, and only if you ask for it: you turn on **Free Up iCloud Storage**, add photos to the **Move Now** album, or tap **Move** in the bot. A photo is removed only after a verified copy exists on your drive, and photos in the **Keep Forever** album are never removed.
 
 ---
 
@@ -178,7 +175,7 @@ You don't have to quote a specific message. If you just type a label or correcti
 ## What the Bot Cannot Do
 
 - It only sees **your** library on the Mac it's installed on
-- It cannot edit, delete, or move your actual photos — it only reads them
+- It cannot edit your photos
 - It works best with photos that have been described (indexed). Newly added photos may take a few minutes to appear in search results
 - The chat is **private** — only the account configured as the owner can use it
 
@@ -207,4 +204,4 @@ Bot:   Based on the location data and the scenery, this looks like it could be
 
 ---
 
-*Uhella keeps everything local on your Mac. Your photos and conversations never leave your machine.*
+*Uhella's AI and photo index run on your Mac. Messages and photos exchanged with the bot go through Telegram.*

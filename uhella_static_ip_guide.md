@@ -6,15 +6,15 @@ The simplest of Uhella's remote-access options: no install, no sign-in, nothing 
 
 ## What This Is (and Isn't)
 
-Uhella's backend always listens on your home network — it doesn't need Tailscale or Telegram to be reachable from other devices in your house. This option is just a way to find the address to type in.
+Uhella's backend always listens on your home network — it doesn't need Tailscale to be reachable from other devices in your house. This option is just a way to find the address to type in.
 
-| | **Local Access** | Tailscale / PGY | Telegram |
-|---|---|---|---|
-| Setup required | None | Mac wizard + iPhone install/sign-in | Create a bot, paste a token |
-| Works away from home | ❌ No | ✅ Yes | ✅ Yes |
-| Full Uhella app | ✅ Yes | ✅ Yes | ❌ Chat only |
+| | **Local Access** | Tailscale / PGY |
+|---|---|---|
+| Setup required | None | Install and sign in on Mac and iPhone |
+| Works away from home | ❌ No | ✅ Yes |
+| Full Uhella app | ✅ Yes | ✅ Yes |
 
-The one real limitation: this **only works when your iPhone is on the same Wi-Fi/local network as your Mac.** Take your phone out of the house and it won't connect this way — that's what Tailscale/PGY or Telegram are for.
+The one real limitation: this **only works when your iPhone is on the same Wi-Fi/local network as your Mac.** Take your phone out of the house and it won't connect this way — that's what Tailscale/PGY is for.
 
 ---
 
@@ -48,7 +48,7 @@ The machine name (the `.local` hostname) doesn't have that problem — it stays 
 ## Entering It on the iPhone
 
 1. Open Uhella on your iPhone.
-2. Tap the server icon.
+2. Go to **Me → Connect to Mac**.
 3. Paste the address you copied into the manual entry field.
 
 This is the exact same picker screen you'd use for Tailscale — the only difference is that this address only works while your iPhone is connected to the same Wi-Fi network as your Mac.

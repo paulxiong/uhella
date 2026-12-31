@@ -1,6 +1,6 @@
 # Uhella — Full Access From Anywhere, With Tailscale
 
-Chatting with your photos over Telegram is great, but sometimes you want the *real* app — the full gallery, the timeline, the search UI — not just a chat window. Tailscale is how you get that, from anywhere in the world.
+At home, the Uhella iPhone app finds your Mac over Wi-Fi by itself. Tailscale lets it reach your Mac when you're out, from anywhere in the world.
 
 > **Prefer a Chinese alternative?** Uhella also tests against **贝锐蒲公英 (PGY)** as a drop-in alternative to Tailscale, useful if Tailscale doesn't work well where you are. It's offered side-by-side with Tailscale in the same setup window described below.
 
@@ -8,16 +8,13 @@ Chatting with your photos over Telegram is great, but sometimes you want the *re
 
 ## What Tailscale Adds
 
-Telegram gives you a conversation with your photos. Tailscale (or PGY) gives you the whole app.
-
-| | Telegram | **Tailscale / PGY** |
+| | Home Wi-Fi only | **Tailscale / PGY** |
 |---|---|---|
-| Full Uhella app (gallery, timeline, search UI) | ❌ No — chat only | ✅ Yes |
-| Works away from home | ✅ Yes | ✅ Yes |
-| One-time setup | Create a bot, paste a token | Install + sign in (once each, on Mac and iPhone) |
-| What it feels like | Texting a friend about your photos | Using Uhella exactly like you would at home |
+| Full Uhella app | ✅ Yes | ✅ Yes |
+| Works away from home | ❌ No | ✅ Yes |
+| One-time setup | None | Install + sign in (once each, on Mac and iPhone) |
 
-Of Uhella's remote-access options, Tailscale is the richest — it's a private, encrypted network between your own devices, so your iPhone can reach your Mac's full backend as if it were sitting on your home Wi-Fi, no matter where you actually are. It's also the foundation for **[Share For You Cards link sharing](uhella_link_sharing_guide.md)**, if you want to send a card to someone who doesn't use Uhella at all.
+Tailscale is a private, encrypted network between your own devices, so your iPhone can reach your Mac's full backend as if it were sitting on your home Wi-Fi, no matter where you actually are. It's also the foundation for **[link sharing](uhella_link_sharing_guide.md)**, if you want to send a card or a Home Design room to someone who doesn't use Uhella at all.
 
 It's not a zero-click process — there's a one-time install-and-sign-in on the Mac, plus a one-time App Store install and sign-in on the iPhone. After that, it just works, from anywhere.
 
@@ -25,7 +22,7 @@ It's not a zero-click process — there's a one-time install-and-sign-in on the 
 
 ## Mac-Side Setup
 
-In the Uhella menu bar app, open **Remote Access → Set Up Remote Access…** (the **Remote Access** submenu also holds **About Remote Access…**, link sharing, and Telegram configuration — all of Uhella's remote-access options now live together there). A window opens, headed **"Remote Access"**, offering both **Tailscale** and **贝锐蒲公英 (PGY)** as tested options, and adapts to your current status — there's no forced multi-step wizard, and you can reopen it anytime to check where things stand.
+In the Uhella menu bar app, open **Remote Access → Set Up Remote Access…** (the **Remote Access** submenu also holds **About Remote Access…** and link sharing). A window opens, headed **"Remote Access"**, offering both **Tailscale** and **贝锐蒲公英 (PGY)** as tested options, and adapts to your current status — there's no forced multi-step wizard, and you can reopen it anytime to check where things stand.
 
 <img src="remote_access_setup_en.png" alt="Set Up Remote Access" width="420" />
 
@@ -47,7 +44,7 @@ Close and reopen the **Remote Access** submenu in Uhella's menu bar. It now show
 
 1. **Install Tailscale from the App Store** on your iPhone — it's free.
 2. **Sign in with the exact same Tailscale account** you used on the Mac in the sign-in step above. Both devices need to be on the same tailnet for this to work.
-3. **Open Uhella**, tap the server icon, and paste the address you copied from your Mac's "All Set" step into the manual entry field.
+3. **Open Uhella**, go to **Me → Connect to Mac**, and enter your Mac's `.ts.net` hostname in the manual entry field.
 
 That's it — Uhella now talks to your Mac over Tailscale, wherever you are.
 
@@ -70,7 +67,7 @@ If you're comfortable trusting your own home Wi-Fi with your photos, you can be 
 
 This trust model depends on keeping your tailnet exactly as private as your home Wi-Fi is: don't share this Mac with another person's Tailscale account — that would let someone outside your own circle of devices reach Uhella's backend, which has no login or access control of its own beyond "being on the tailnet."
 
-The one deliberate exception is Tailscale **Funnel**, which Uhella's own **[link sharing feature](uhella_link_sharing_guide.md)** asks you to turn on. Funnel does expose something to the public internet — but only the one URL Uhella serves for a card you've chosen to share, never your backend, your Photos library, or your Telegram bot. Don't turn Funnel on for anything else unless you understand what it exposes.
+The one deliberate exception is Tailscale **Funnel**, which Uhella's own **[link sharing feature](uhella_link_sharing_guide.md)** asks you to turn on. Funnel does expose something to the public internet — but only the page server for the cards and rooms you've chosen to share, never your backend or your Photos library. Don't turn Funnel on for anything else unless you understand what it exposes.
 
 ---
 

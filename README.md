@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://github.com/user-attachments/assets/b34cd72d-176b-44dd-bb46-093375b3bd2e" alt="Uhella — free up your iCloud space" width="420" />
+<img src="hero_en.png" alt="Uhella — free up your iCloud space" width="640" />
 
 # Uhella
 
@@ -24,7 +24,9 @@ Uhella is a free Mac menu-bar app that solves the "iCloud storage full" problem 
 
 It safely moves your **older photo originals out of iCloud and onto your own Mac or external drive**, and only removes anything from iCloud after a verified copy exists on your disk. On top of that, it gives you **private AI photo search** — ask for *"lions"*, *"Nairobi 2025"*, or *"sunset at the beach"* from your phone, and the AI that answers runs entirely on your Mac.
 
-On your phone, use the free **[Uhella iPhone app](https://apps.apple.com/us/app/uhella/id6737429973)** — it finds your Mac on your Wi-Fi by itself — or a Telegram bot. Your choice.
+On your phone, use the free **[Uhella iPhone app](https://apps.apple.com/us/app/uhella/id6737429973)** — it finds your Mac on your Wi-Fi by itself.
+
+You can also turn your photos into a home that family and friends visit from a link: see **[Home Design](#home-design)**.
 
 ## Why Uhella?
 
@@ -44,8 +46,7 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 1. **Local AI learns your library.** A vision model on your Mac looks at every photo and writes a description; nothing is uploaded anywhere.
 2. **Originals are archived to your drive.** Full-quality originals are continuously exported into monthly folders (`~/uhella_archives/2026-07/ …`) on the disk you choose, and each file is **verified** against the archive.
 3. **You free iCloud space — your way.**
-   - Tap the **Move** button when Uhella tells you photos are safely archived, or
-   - Open **Set Up Auto iCloud Cleanup…** from the menu bar, set "keep at most N photos," and let it run itself, or
+   - Open **Free Up iCloud Storage** from the menu bar, set how many of your newest photos to keep, and let it run itself, or
    - Drag photos into the **Move Now** album to archive them immediately.
 
 > **Safety first 🛡️**
@@ -56,18 +57,43 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 - 🔍 **Search by memory, not keywords** — "kids at the beach last summer" just works, powered by local Gemma + vision models
 - 🗂️ **Browse results by date or place** — jump straight to "everything from this trip" or "everything from this month," no typing required
 - 📱 **iPhone app included** — the free [Uhella app](https://apps.apple.com/us/app/uhella/id6737429973) connects straight to your Mac, zero setup on your home Wi-Fi
-- 🔗 **Share For You Cards** — send anyone a link + QR code to one of your photo cards; it opens on their phone or computer with no app install and no account, served straight from your Mac
-- ✏️ **Edit For You cards** — add or remove photos from a card anytime, or delete the card entirely
+- 🏠 **Home Design** — put photos on display in the rooms of a home, and send family a link to decorate a room themselves ([more below](#home-design))
+- 🖼️ **Find Similar** — paste a screenshot or pick a photo, and find photos like it across your libraries (needs a Mac with Apple silicon)
+- 🔗 **Share For You Cards** — send anyone a link + QR code to one of your photo cards; it opens on their phone or computer with no app install and no account, served straight from your Mac. Card links stop working after 3 days
+- ✏️ **Edit For You cards** — add or remove photos anytime, paste text onto a card, or delete the card entirely
 - 📌 **Pin photos into Groups** — rate shots Love / Like / Neutral as you browse, and pin the best ones into one of several Groups, ready to turn into a video or collage
 - 🎬 **Generate Video** — turn a Group into a photo-slideshow video, with per-photo display duration (1–10 seconds) and an optional recorded voiceover
 - 🧩 **Generate Collage** — combine a Group's photos into a single collage image
 - 🔎 **Multi-stop pan & zoom** — pinch to zoom and drag to set a start point and multiple stops, for a Ken-Burns-style moving shot across each photo in the video
-- 💬 **Telegram bot (optional)** — prefer chat? Search, browse, and free space from any Telegram app
-- 🗄️ **Auto iCloud Cleanup** — keep iCloud at a fixed size, oldest photos move off automatically
+- 🗄️ **Free Up iCloud Storage** — keep your newest photos in iCloud; the oldest move off automatically
 - ⚡ **Move Now / Keep Forever / Uhella Download albums** — drag photos into **Move Now** to archive them immediately, into **Keep Forever** so they're never moved; whenever you download a photo from within the Uhella app, it's auto-tagged into **Uhella Download** so the backend doesn't re-download and re-archive an old photo all over again — remove it from that album yourself if you no longer want that protection
 - 📚 **Multiple Photos libraries** — switch between libraries from the menu bar
-- 💾 **Any drive, movable anytime** — archive to an external disk and migrate later with *Copy Storage to New Drive*, or pick where Uhella keeps its own data with *Choose App Data Location*
+- 💾 **Any drive, movable anytime** — archive to an external disk and migrate later with *Copy Storage to New Drive*, or pick where Uhella keeps its own data with *Choose App Data Location*. Thumbnails and video previews can live on another drive too, under *Photo & Video Cache*
 - 🔄 **Auto-updates** — Auto Upgrade is on by default; Uhella checks for updates in the background and installs them
+
+## Home Design
+
+Give your photos a home. Uhella sets up a house for you with an entry hall, a living room, family room, dining room and library, plus five bedrooms you can rename.
+
+1. **Fill a room.** Open any photo or For You card in the iPhone app and choose **Show in a room**.
+2. **Choose what guests see.** In **Me → Home Design**, open a room and check the photos to display.
+3. **Send the room's link.** Choose **Get share link** in the room's menu. Whoever gets it can decorate that room right in their browser, with no app and no password. From the room's page they can share a view-only link with anyone else.
+
+<table>
+<tr>
+<td align="center"><img src="screenshot_cardmenu_en.png" alt="Card menu with Show in a room" width="220" /><br>A card's menu: <b>Show in a room</b></td>
+<td align="center"><img src="screenshot_homedesign_en.png" alt="Home Design room list" width="220" /><br>Your rooms in <b>Me → Home Design</b></td>
+</tr>
+</table>
+
+Good to know before you send a link:
+
+- Every room link also shows what's on display in the entry hall and the four public rooms. Other bedrooms stay locked.
+- Someone with a decorating link sees all the photos you added to that room, not only the ones on display, and can remove them from the room. Your originals aren't touched.
+- Room links work until you choose **Turn off links** in the room's menu.
+- Your Mac serves the photos, so it has to be on. If it isn't, visitors see "The host isn't home right now."
+
+Home Design needs iPhone app 2.5.4 or later, and the one-time [link sharing setup](uhella_link_sharing_guide.md) before you can send links.
 
 ## Screenshots
 
@@ -78,7 +104,7 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 <td align="center" width="33%"><img src="screenshot_foryou_en.png" alt="For You — AI-curated cards" width="200" /><br><b>For You</b><br>AI-curated cards from your own photos</td>
 </tr>
 <tr>
-<td align="center" width="33%"><img src="screenshot_editcard_en.png" alt="Edit a For You card" width="200" /><br><b>Edit a Card</b><br>Add or remove photos anytime</td>
+<td align="center" width="33%"><img src="screenshot_editcard_en.png" alt="Edit a For You card" width="200" /><br><b>Edit a Card</b><br>Change its photos, add text, or remove it</td>
 <td align="center" width="33%"><img src="screenshot_share_en.png" alt="Share For You Cards" width="200" /><br><b>Share</b><br>Turn any card into a link + QR code</td>
 <td align="center" width="33%"><img src="screenshot_me_en.png" alt="Me — settings and control" width="200" /><br><b>Me</b><br>Everything stays under your control</td>
 </tr>
@@ -101,7 +127,11 @@ iCloud 2 TB costs about **$120 every year**. A hard drive you probably already o
 1. **[Download the DMG](https://github.com/paulxiong/uhella/releases/latest)** — pick `…_arm64.dmg` for Apple Silicon (M-series) or `…_x86_64.dmg` for Intel Macs.
 2. Open it and **drag Uhella Backend to Applications**, then launch it.
 3. A **step-by-step setup window** takes over: it downloads the local AI models (~7 GB, one time, with progress bars). No terminal, no config files.
-4. When macOS asks, allow **Photos access**, **Full Disk Access**, and **Accessibility** — Uhella shows you exactly where to click for each.
+
+   <img src="setup_en.png" alt="Uhella setup window" width="360" />
+
+4. In the **Photos** app, open **Settings → iCloud** and choose **Download Originals to this Mac**, so Uhella has full-quality files to archive.
+5. When macOS asks, allow **Photos access**, **Full Disk Access**, and **Accessibility** — Uhella shows you exactly where to click for each.
 
 That's it — Uhella keeps itself updated automatically from then on, and the iPhone app already works over your home Wi-Fi with zero extra setup.
 
@@ -113,36 +143,33 @@ Uhella lives in your **menu bar**:
 
 <img src="menu_en.png" alt="Uhella menu bar" width="360" />
 
-- **Photo Library** — switch libraries, manage libraries & archives, reset the index, clean the photo cache, enable photo content search
+- **Photo Library** — switch libraries, manage libraries & archives, reset the index, set the photo & video cache, clean the photo cache, turn Smart Search and Photo Content Search on or off
 - **Copy Storage to New Drive…**, **Choose App Data Location…**
-- **Set Up Auto iCloud Cleanup…** — set the "keep at most N photos" limit
+- **Free Up iCloud Storage** — set how many of your newest photos stay in iCloud, or leave it off. Until you've decided, it appears near the top of the menu as **⚠️ Confirm iCloud Cleanup: On or Off…**
 - **Local Access…** — look up your Mac's name/IP for a same-Wi-Fi phone connection
-- **Remote Access** — a submenu that holds Tailscale/PGY setup, link sharing, and Telegram (see below)
+- **Quick Setup** — connect your iPhone and test the archive with one sample photo
+- **Remote Access** — a submenu that holds Tailscale/PGY setup and link sharing (see below)
 - **Auto Upgrade**, **Check for Updates**, **Start at Login**, **Keep Awake**
 
 ### On your phone
 
 **At home, on the same Wi-Fi as your Mac, the [Uhella iPhone app](https://apps.apple.com/us/app/uhella/id6737429973) just works** — open it and it **finds your Mac automatically**, nothing to configure. (You can also open **Local Access…** in the menu bar to copy your Mac's name or IP and paste it in once, if you prefer.)
 
-Want to reach your photos when you're **away from home**, or share a card with someone else entirely? That's what the **Remote Access** submenu is for. Pick whichever of these fits you — or skip all of them and keep using Uhella at home only:
+Want to reach your photos when you're **away from home**, or share a card or a room with someone else entirely? That's what the **Remote Access** submenu is for. Pick whichever of these fits you — or skip all of them and keep using Uhella at home only:
 
 **① Tailscale (or PGY) — the full app, from anywhere.** In the menu bar, open **Remote Access → Set Up Remote Access…** and install either the free **[Tailscale](https://tailscale.com)** app, or — if Tailscale doesn't work well where you are — the free **贝锐蒲公英 (PGY)** alternative Uhella also tests against. Sign in with the same account on your iPhone and Mac and that's the whole setup; the Uhella app then reaches your Mac securely from anywhere.
 
 Full walkthrough: **[Tailscale setup guide](uhella_tailscale_guide.md)**
 
-**② Share For You Cards — a public link, no app needed for the other person.** Still in **Remote Access**, open **Set Up Link Sharing…** (a one-time, ~2 minute setup on top of Tailscale). After that, sharing any photo card from the app gives you a link and QR code that opens right in a browser — nothing to install, no account, nothing uploaded anywhere but your own Mac.
+**② Link sharing — send a card or a room, no app needed for the other person.** Still in **Remote Access**, open **Set Up Link Sharing…** (a one-time, ~2 minute setup on top of Tailscale). After that, sharing a photo card or a [Home Design](#home-design) room from the app gives you a link and QR code that opens right in a browser — nothing to install, no account, nothing uploaded anywhere but your own Mac.
 
 Full walkthrough: **[Link sharing setup guide](uhella_link_sharing_guide.md)**
 
-**③ Telegram — chat access, from anywhere** (great for chat lovers, ~4 minutes; more limited than the app — text Q&A only, no photo browsing like the app gives you): in **Remote Access**, click **Configure Telegram…**, create a bot with **@BotFather**, paste the token in, and start chatting:
-
-> `lions` · `Nairobi 2025` · `how many photos from Madagascar?` · `more` · `similar`
-
-Full walkthrough: **[Telegram setup guide](uhella_telegram_guide.md)** · Demo: **[YouTube](https://www.youtube.com/watch?v=K22UKcL3UnM)**
-
-**④ Local Access — a manual fallback, home Wi-Fi only.** In the menu bar app, open **Local Access…** to see your Mac's name and address, and type it into the iPhone app's server picker if auto-discovery ever doesn't find it on its own.
+**③ Local Access — a manual fallback, home Wi-Fi only.** In the menu bar app, open **Local Access…** to see your Mac's name and address, and type it into the iPhone app's server picker if auto-discovery ever doesn't find it on its own.
 
 Full walkthrough: **[Local Access setup guide](uhella_static_ip_guide.md)**
+
+<sub>There is also an older, text-only Telegram bot. It still works but is no longer the recommended way to use Uhella: [Telegram guide](uhella_telegram_guide.md).</sub>
 
 ## FAQ
 
@@ -155,19 +182,21 @@ A photo becomes eligible for removal from iCloud only after its original has bee
 <details>
 <summary><b>What data leaves my Mac?</b></summary>
 
-Your photos are **never uploaded to any AI or cloud service** — all models run locally. Photos leave your Mac only when *you* send them through your own Telegram bot, or *you* share a card via **Share For You Cards**. (For place names, Uhella sends GPS coordinates — never photos — to OpenStreetMap.)
+Your photos are **never uploaded to any AI or cloud service** — all models run locally. Other people can see photos only when *you* share them: a card link, a [Home Design](#home-design) room link, or photos you send to another app. If you set up the older Telegram bot, the photos it sends you go through Telegram.
+
+Two things that aren't photos also leave your Mac: GPS coordinates go to OpenStreetMap to look up place names, and if you allow notifications, their short text goes through OneSignal and Apple.
 </details>
 
 <details>
-<summary><b>Is "Share For You Cards" link sharing safe?</b></summary>
+<summary><b>Is link sharing safe?</b></summary>
 
-Yes — it only exposes the one card you choose to share, served directly from your Mac over a Tailscale Funnel connection. Your library, your backend, and everything else on your Mac stay private. See the **[link sharing guide](uhella_link_sharing_guide.md)** for details.
+A card link opens only that card. A room link opens that room, plus what's on display in the entry hall and public rooms. Both are served directly from your Mac over a Tailscale Funnel connection, and the rest of your library stays private. Anyone who has a link can open it, so send it only to people you trust. See the **[link sharing guide](uhella_link_sharing_guide.md)** for details.
 </details>
 
 <details>
 <summary><b>Do I need Telegram?</b></summary>
 
-No. The **Uhella iPhone app** talks directly to your Mac — on your home Wi-Fi it connects with zero setup. Telegram is just an alternative if you prefer chatting.
+No. The **Uhella iPhone app** talks directly to your Mac, and on your home Wi-Fi it connects with zero setup.
 </details>
 
 <details>
